@@ -1,28 +1,28 @@
 A##
-AWS	Amazon Web Services
-Amazon ES	Amazon Elasticsearch Service
-AMI	Amazon Machine Image
-API	Application Programming Interface
-AI	Artificial Intelligence
-ACL	Access Control List
-ALB	Application Load Balancer
-ARN	Amazon Resource Name
-AZ	Availability Zone
-ACM	AWS Certificate Management
-ASG	Auto Scaling Group
-AES	Advanced Encryption System
-ADFS	Active Directory Federation Service
-AVX	Advanced Vector Extensions
+* AWS	Amazon Web Services
+* Amazon ES	Amazon Elasticsearch Service
+* AMI	Amazon Machine Image
+* API	Application Programming Interface
+* AI	Artificial Intelligence
+* ACL	Access Control List
+* ALB	Application Load Balancer
+* ARN	Amazon Resource Name
+* AZ	Availability Zone
+* ACM	AWS Certificate Management
+* ASG	Auto Scaling Group
+* AES	Advanced Encryption System
+* ADFS	Active Directory Federation Service
+* AVX	Advanced Vector Extensions
 B##
 BYOL	Bring Your Own License
 C## 
-CDN	Content Delivery Network
-CRC	Cyclic Redundancy Check
-CLI	Command Line Interface
-CIDR	 Classless Inter-Domain Routing
-CORS	 Cross Origin Resource Sharing
-CRR	 Cross Region Replication
-CI/CD	Continuous Integration/Continuous Deployment
+* CDN	Content Delivery Network
+* CRC	Cyclic Redundancy Check
+* CLI	Command Line Interface
+* CIDR	 Classless Inter-Domain Routing
+* CORS	 Cross Origin Resource Sharing
+* CRR	 Cross Region Replication
+* CI/CD	Continuous Integration/Continuous Deployment
 D## 
 DMS	Database Migration Service
 DNS	Domain Name System
@@ -105,32 +105,31 @@ RIE	Runtime Interface Emulator
 RTO     Recovery Time Objective
 RPO     Recovery Point Objective
 S## 
-SSEServer Side Encryption
-
-S3	Simple Storage Service
-S3 RTC	S3 Replication Time Control
-SRR	Same Region Replication
-SMS	Server Migration Service
-SWF	Simple Workflow Service
-SES	Simple Email Service
-SNS	Simple Notification Service
-SQS	Simple Queue Service
-SES	Simple Email Service
-SLA	Service Level Agreement
-SSL	Secure Socket Layer
-SOA	Start of Authority
-SDK	Software Development Kit
-SSH	Secure Shell
-SAR	Serverless Application Repository
-SRD	Scalable Reliable Datagrams
-SSO	Single Sign-On
-SAML	Security Assertion Markup Language
-SaaS	Software-as-a-Service
-SaaS	Security-as-a-Service
-SCP	Service Control Policies
-SCA	Storage Class Analysis
-STS	Security Token Service
-SNI	Server Name Indication
+* SSEServer Side Encryption
+* S3	Simple Storage Service
+* S3 RTC	S3 Replication Time Control
+* SRR	Same Region Replication
+* SMS	Server Migration Service
+* SWF	Simple Workflow Service
+* SES	Simple Email Service
+* SNS	Simple Notification Service
+* SQS	Simple Queue Service
+* SES	Simple Email Service
+* SLA	Service Level Agreement
+* SSL	Secure Socket Layer
+* SOA	Start of Authority
+* SDK	Software Development Kit
+* SSH	Secure Shell
+* SAR	Serverless Application Repository
+* SRD	Scalable Reliable Datagrams
+* SSO	Single Sign-On
+* SAML	Security Assertion Markup Language
+* SaaS	Software-as-a-Service
+* SaaS	Security-as-a-Service
+* SCP	Service Control Policies
+* SCA	Storage Class Analysis
+* STS	Security Token Service
+* SNI	Server Name Indication
 T## 
 TTL	Time To Live
 TLS	Transport Layer Security
