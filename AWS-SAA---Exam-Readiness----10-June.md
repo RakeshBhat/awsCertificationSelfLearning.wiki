@@ -1,0 +1,177 @@
+### #####################################
+### AWS SAA - Exam Readiness
+### #####################################
+
+### Keywords
+- SAN / DAS / NAS
+- Message Brokers
+- FAQs
+    - EC2
+    - S3
+    - ELB
+    - EFS
+    - CloudFront
+    - CloudWatch
+    - EC2 Auto Scaling
+
+
+- SPOF (Single Point of Failure)
+- Infrastructure-as-Code
+    - Terraform
+    - CloudFormation
+- AWS Well Architected Framework
+- DB Caching
+- CDN --> Content Delivery Network
+
+### AWS Storage Portfolio
+- Object
+    - S3 | Internet Accessible unlimited Storage
+        - Storage classes
+        - versioning
+        - lifecyle policies
+        - Cross-Region Replication
+        - S3 Glacier
+            - Retrieval Request
+                - Expedited (1-5 minutes) $$$
+                - Standard (3-5 Hours) $$
+                - Bulk (upto 12 hours) $
+        - S3 Access Control
+            - ACLs
+            - Bucket Policies
+            - IAM Policies
+
+- Block
+    - EBS | Persistent Block Storage | SAN
+        - SSD Based
+        - HDD Based
+    - Instance Store | Ephemeral Block Storage | DAS
+- File/Network
+    - EFS | Linux workloads | NFS 4.0, 4.1
+    - FSx | Windows workloads | CIFS/NTFS, SMB
+
+### Decoupling on AWS
+- ELB
+    - ALB
+    - NLB
+    - GLB
+- SNS (Notifications)
+    - Emails
+    - Chat
+    - SMS
+- Message Brokers
+    - SQS
+    - Amazon MQ
+
+### Infrastructure as Code on AWS
+- CloudFormation
+    - Templates
+        - YAML
+        - JSON
+    - Stacks (Collection of Resources created using CloudFormation)
+    - Stacksets
+    - Change Sets
+    - Drift Detection
+
+- AWS CDK
+- 
+
+### Compute on AWS 
+- Virtual Machines
+    - EC2 instances
+- Containers
+    - ECS
+    - EKS
+    - ECR 
+- Serverless
+    - Lambda
+
+### Databases on AWS
+- Relational
+    - RDS
+      - DB Engines
+          - Mariadb
+          - MySQL
+          - MSSQL
+          - Oracle
+          - PostgreSQL
+          - Amazon Aurora
+      - Features
+          - Read Replicas
+          - Multi-AZ
+          - Snapshots
+          - Automated Backups
+
+- Non-relational
+    - DynamoDB
+    - DocumentDB (MongoDB compatible)
+- Purpose Built databases
+    - QLDB
+    - Neptune
+    - Timestream
+
+https://aws.amazon.com/products/databases/
+
+### Caching on AWS
+- Web content Caching
+    - CloudFront (CDN)
+- DB Caching
+    - ElastiCache
+        - Redis
+        - Memcached
+
+
+### Monitoring on AWS
+- CloudWatch
+- CloudTrail
+- VPC FLow logs
+- 
+
+### Security on AWS
+
+- Shared Responsibility Model
+- Authentication and Authorization on AWS
+    - IAM
+        - Users
+        - Groups
+        - Policies
+        - Roles
+    - Congnito
+
+
+### Networking on AWS
+- VPC
+  **Routing**
+    - Subnets
+        - Public and private
+    - Route Tables
+    - Internet Gateway
+    - NAT Gateway
+    - ENI (Elastic Network Interface)
+    - Elastic IPs
+  **Security**
+    - Security Groups
+    - NACLs
+
+- Hybrid Connectivity
+    - VPC Peering
+    - Transit Gateway
+    - VPC Endpoints
+    - Direct Connect
+
+### References
+
+- https://aws.amazon.com/certification/
+- https://aws.amazon.com/certification/certified-solutions-architect-associate/?ch=tile&tile=getstarted
+- https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf
+- https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-volume-types.html
+- https://aws.amazon.com/s3/storage-classes/
+- https://aws.amazon.com/architecture/well-architected/
+- https://docs.aws.amazon.com/wellarchitected/latest/framework/wellarchitected-framework.pdf#welcome
+- https://aws.amazon.com/products/databases/
+- https://d0.awsstatic.com/whitepapers/Security/AWS_Security_Whitepaper.pdf
+- https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/how-aws-pricing-works.pdf
+- https://d1.awsstatic.com/training-and-certification/ramp-up_guides/Ramp-Up_Guide_Architect.pdf
+- https://docs.aws.amazon.com/whitepapers/latest/introduction-aws-security/introduction-aws-security.pdf
+
+
+
