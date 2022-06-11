@@ -2,6 +2,8 @@
 ### AWS SAA - Exam Readiness
 ### #####################################
 
+### 
+
 ### Keywords
 - SAN / DAS / NAS
 - Message Brokers
@@ -140,13 +142,13 @@ https://aws.amazon.com/products/databases/
 
 
 ### Networking on AWS
-- VPC
+- [VPC](https://aws.amazon.com/vpc/)
   **Routing**
-    - Subnets
+    - Subnets(https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html)
         - Public and private
     - Route Tables
     - Internet Gateway
-    - NAT Gateway
+    - NAT Gateway(https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html)
     - ENI (Elastic Network Interface)
     - Elastic IPs
   **Security**
