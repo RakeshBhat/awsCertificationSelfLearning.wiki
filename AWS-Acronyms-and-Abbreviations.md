@@ -1,4 +1,4 @@
-A##
+## A
 * AWS	Amazon Web Services
 * Amazon ES	Amazon Elasticsearch Service
 * AMI	Amazon Machine Image
@@ -17,6 +17,7 @@ B##
 BYOL	Bring Your Own License
 C## 
 * CDN	Content Delivery Network
+* CDK   Cloud Development Kit
 * CRC	Cyclic Redundancy Check
 * CLI	Command Line Interface
 * CIDR	 Classless Inter-Domain Routing
@@ -24,48 +25,48 @@ C##
 * CRR	 Cross Region Replication
 * CI/CD	Continuous Integration/Continuous Deployment
 D## 
-DMS	Database Migration Service
-DNS	Domain Name System
-DDoS	Distributed Denial of Service
-DoS	Denial of Service
-DaaS	Desktop as-a-Service
-DR      Disaster Recovery
+* DMS	Database Migration Service
+* DNS	Domain Name System
+* DDoS	Distributed Denial of Service
+* DoS	Denial of Service
+* DaaS	Desktop as-a-Service
+* DR      Disaster Recovery
 E## 
-EC2	Elastic Compute Cloud
-ECS	EC2 Container Service
-ECR	Elastic Container Registry
-EFS	Elastic File System
-EI	Elastic Inference
-ENA	Elastic Network Adapter
-EKS	Elastic Kubernetes Service
-EBS	Elastic Block Store
-EMR	Elastic MapReduce
-ELB	Elastic Load Balancing
-EFA	Elastic Fabric Adapter
- EIP	Elastic IP
- EDA	Electronic Design Automation
-ENI	Elastic Network Interface
-ECU	EC2 Compute Unit
+* EC2	Elastic Compute Cloud
+* ECS	EC2 Container Service
+* ECR	Elastic Container Registry
+* EFS	Elastic File System
+* EI	Elastic Inference
+* ENA	Elastic Network Adapter
+* EKS	Elastic Kubernetes Service
+* EBS	Elastic Block Store
+* EMR	Elastic MapReduce
+* ELB	Elastic Load Balancing
+* EFA	Elastic Fabric Adapter
+* EIP	Elastic IP
+* EDA	Electronic Design Automation
+* ENI	Elastic Network Interface
+* ECU	EC2 Compute Unit
 F## 
 FIFO	First In First Out
 FaaS	Function as-a-Service
 H## 
-HPC	High-Performance Compute
-HVM	Hardware Virtual Machine
- HTTP	 Hypertext Transfer Protocol
- HTTPS	 HTTP Secure
- HDK	 Hardware Development Kit
+* HPC	High-Performance Compute
+* HVM	Hardware Virtual Machine
+* HTTP	Hypertext Transfer Protocol
+* HTTPS	HTTP Secure
+* HDK	Hardware Development Kit
 I## 
-IAM	Identity & Access Management
-iOT	Internet Of Things
-S3 IA	S3 Infrequent Access
-iSCSI	Internet Small Computer Storage Interface
-IOPS	Input/Output Operation Per Second
- IGW	 Internet Gateway
- ICMP	 Internet Control Message Protocol
- IP	Internet Protocol
- IPSec	Internet Protocol Security
-IaaS	Infrastructure-as-a-Service
+* IAM	Identity & Access Management
+* iOT	Internet Of Things
+* S3 IA	S3 Infrequent Access
+* iSCSI	Internet Small Computer Storage Interface
+* IOPS	Input/Output Operation Per Second
+*  IGW	 Internet Gateway
+*  ICMP	 Internet Control Message Protocol
+*  IP	Internet Protocol
+*  IPSec	Internet Protocol Security
+* IaaS	Infrastructure-as-a-Service
 J## 
 JSON	JavaScript Object Notation
 K## 
@@ -75,36 +76,35 @@ L##
 LB	Load Balancer
 LCU	Load Balancer Capacity Unit
 M## 
-MFA	Multi-Factor Authentication
-MSTSC	Microsoft Terminal Service Client
-MPP	 Massive Parallel Processing
-MITM	Man in the Middle Attack
-MPLS	Multi Protocol Label Switching
+* MFA	Multi-Factor Authentication
+* MSTSC	Microsoft Terminal Service Client
+* MPP	 Massive Parallel Processing
+* MITM	Man in the Middle Attack
+* MPLS	Multi Protocol Label Switching
 N## 
-NFS	Network File System
-NS	Name Server
- NAT	 Network Address Translation
- NVMe	 Non-Volatile Memory Express
+* NFS	Network File System
+* NS	Name Server
+* NAT	 Network Address Translation
+* NVMe	 Non-Volatile Memory Express
 O## 
-OLTP	Online Transaction Processing
-OLAP	Online Analytics Processing
-OCI	Open Container Initiative
-P## 
-PCI DSS	Payment Card Industry Data Security Standard
-PVM	Para Virtual Machine
-PV	ParaVirtual
-PaaS	Platform as a Service
-R## 
-RAIDRedundant Array of Independent Disk
-
-RDS	Relational Database Service
-RRS	Reduced Redundancy Storage
-RI	Reserved Instance
-RAM	Random-access Memory
-RIE	Runtime Interface Emulator
-RTO     Recovery Time Objective
-RPO     Recovery Point Objective
-S## 
+* OLTP	Online Transaction Processing
+* OLAP	Online Analytics Processing
+* OCI	Open Container Initiative
+## P 
+* PCI DSS	Payment Card Industry Data Security Standard
+* PVM	Para Virtual Machine
+* PV	ParaVirtual
+* PaaS	Platform as a Service
+## R 
+* RAIDRedundant Array of Independent Disk
+* RDS	Relational Database Service
+* RRS	Reduced Redundancy Storage
+* RI	Reserved Instance
+* RAM	Random-access Memory
+* RIE	Runtime Interface Emulator
+* RTO     Recovery Time Objective
+* RPO     Recovery Point Objective
+## S 
 * SSEServer Side Encryption
 * S3	Simple Storage Service
 * S3 RTC	S3 Replication Time Control
@@ -131,22 +131,22 @@ S##
 * STS	Security Token Service
 * SNI	Server Name Indication
 T## 
-TTL	Time To Live
-TLS	Transport Layer Security
-TPM	Trusted Platform Module
-TME	Total Memory Encryption
-TPM	Technical Program Manager
-TPS	Transaction Per Second
-TCP	Transmission Control Protocol
-TCO     Total Cost of Ownership
+* TTL	Time To Live
+* TLS	Transport Layer Security
+* TPM	Trusted Platform Module
+* TME	Total Memory Encryption
+* TPM	Technical Program Manager
+* TPS	Transaction Per Second
+* TCP	Transmission Control Protocol
+* TCO     Total Cost of Ownership
 V## 
-VPC	Virtual Private Cloud
-VM	Virtual Machine
-VTL	Virtual Tape Library
-VPN	Virtual Private Network
-VLAN	Virtual Local Area Network
-VDI	Virtual Desktop Infrastructure
-VPG	Virtual Private Gateway
+* VPC	Virtual Private Cloud
+* VM	Virtual Machine
+* VTL	Virtual Tape Library
+* VPN	Virtual Private Network
+* VLAN	Virtual Local Area Network
+* VDI	Virtual Desktop Infrastructure
+* VPG	Virtual Private Gateway
 W## 
-WAFWeb Application Firewall   
-WAR    Well Architected Review
+* WAFWeb Application Firewall   
+* WAR    Well Architected Review
