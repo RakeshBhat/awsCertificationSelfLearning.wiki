@@ -13,9 +13,9 @@
 * AES	Advanced Encryption System
 * ADFS	Active Directory Federation Service
 * AVX	Advanced Vector Extensions
-B##
+## B
 BYOL	Bring Your Own License
-C## 
+## C
 * CDN	Content Delivery Network
 * CDK   Cloud Development Kit
 * CRC	Cyclic Redundancy Check
@@ -24,14 +24,14 @@ C##
 * CORS	 Cross Origin Resource Sharing
 * CRR	 Cross Region Replication
 * CI/CD	Continuous Integration/Continuous Deployment
-D## 
+## D 
 * DMS	Database Migration Service
 * DNS	Domain Name System
 * DDoS	Distributed Denial of Service
 * DoS	Denial of Service
 * DaaS	Desktop as-a-Service
 * DR      Disaster Recovery
-E## 
+## E 
 * EC2	Elastic Compute Cloud
 * ECS	EC2 Container Service
 * ECR	Elastic Container Registry
@@ -47,46 +47,48 @@ E##
 * EDA	Electronic Design Automation
 * ENI	Elastic Network Interface
 * ECU	EC2 Compute Unit
-F## 
+## F 
 FIFO	First In First Out
 FaaS	Function as-a-Service
-H## 
+## G
+* GW    Gateway
+## H 
 * HPC	High-Performance Compute
 * HVM	Hardware Virtual Machine
 * HTTP	Hypertext Transfer Protocol
 * HTTPS	HTTP Secure
 * HDK	Hardware Development Kit
-I## 
+## I 
 * IAM	Identity & Access Management
 * iOT	Internet Of Things
 * S3 IA	S3 Infrequent Access
 * iSCSI	Internet Small Computer Storage Interface
 * IOPS	Input/Output Operation Per Second
-*  IGW	 Internet Gateway
-*  ICMP	 Internet Control Message Protocol
-*  IP	Internet Protocol
-*  IPSec	Internet Protocol Security
+* IGW	 Internet Gateway
+* ICMP	 Internet Control Message Protocol
+* IP	Internet Protocol
+* IPSec	Internet Protocol Security
 * IaaS	Infrastructure-as-a-Service
-J## 
+## J 
 JSON	JavaScript Object Notation
-K## 
+## K 
 KMS	Key Management Service
 KVM	Kernel-based Virtual Machine
-L## 
+## L 
 LB	Load Balancer
 LCU	Load Balancer Capacity Unit
-M## 
+## M 
 * MFA	Multi-Factor Authentication
 * MSTSC	Microsoft Terminal Service Client
 * MPP	 Massive Parallel Processing
 * MITM	Man in the Middle Attack
 * MPLS	Multi Protocol Label Switching
-N## 
+## N 
 * NFS	Network File System
 * NS	Name Server
 * NAT	 Network Address Translation
 * NVMe	 Non-Volatile Memory Express
-O## 
+## O 
 * OLTP	Online Transaction Processing
 * OLAP	Online Analytics Processing
 * OCI	Open Container Initiative
@@ -130,7 +132,7 @@ O##
 * SCA	Storage Class Analysis
 * STS	Security Token Service
 * SNI	Server Name Indication
-T## 
+## T 
 * TTL	Time To Live
 * TLS	Transport Layer Security
 * TPM	Trusted Platform Module
@@ -139,7 +141,7 @@ T##
 * TPS	Transaction Per Second
 * TCP	Transmission Control Protocol
 * TCO     Total Cost of Ownership
-V## 
+## V 
 * VPC	Virtual Private Cloud
 * VM	Virtual Machine
 * VTL	Virtual Tape Library
@@ -147,6 +149,6 @@ V##
 * VLAN	Virtual Local Area Network
 * VDI	Virtual Desktop Infrastructure
 * VPG	Virtual Private Gateway
-W## 
+## W 
 * WAFWeb Application Firewall   
 * WAR    Well Architected Review
