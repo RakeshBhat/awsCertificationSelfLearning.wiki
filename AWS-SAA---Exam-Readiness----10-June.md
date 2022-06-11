@@ -19,8 +19,8 @@
 - Infrastructure-as-Code
     - Terraform
     - CloudFormation
-- AWS Well Architected Framework
-- DB Caching
+- [AWS Well Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+- [Database Caching](https://aws.amazon.com/caching/database-caching/)
 - CDN --> Content Delivery Network
 
 ### AWS Storage Portfolio
@@ -28,7 +28,7 @@
     - S3 | Internet Accessible unlimited Storage
         - Storage classes
         - versioning
-        - lifecyle policies
+        - life-cycle policies
         - Cross-Region Replication
         - S3 Glacier
             - Retrieval Request
@@ -113,11 +113,12 @@ https://aws.amazon.com/products/databases/
 
 ### Caching on AWS
 - Web content Caching
-    - CloudFront (CDN)
-- DB Caching
-    - ElastiCache
-        - Redis
-        - Memcached
+    - CloudFront (Content Delivery Network)(https://aws.amazon.com/caching/cdn/)
+- Database Caching
+    - [ElastiCache](https://aws.amazon.com/elasticache/)
+        - ElastiCache Engines
+          - [Redis](https://aws.amazon.com/elasticache/redis/)
+          - [Memcached](https://aws.amazon.com/elasticache/memcached/)
 
 
 ### Monitoring on AWS
