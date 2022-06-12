@@ -13,6 +13,7 @@
 * AES	Advanced Encryption System
 * ADFS	Active Directory Federation Service
 * AVX	Advanced Vector Extensions
+* AR    AWS Regions
 ## B
 BYOL	Bring Your Own License
 ## C
@@ -25,12 +26,13 @@ BYOL	Bring Your Own License
 * CRR	 Cross Region Replication
 * CI/CD	Continuous Integration/Continuous Deployment
 ## D 
+* DC    AWS Direct Connect
 * DMS	Database Migration Service
 * DNS	Domain Name System
 * DDoS	Distributed Denial of Service
 * DoS	Denial of Service
 * DaaS	Desktop as-a-Service
-* DR      Disaster Recovery
+* DR    Disaster Recovery
 ## E 
 * EC2	Elastic Compute Cloud
 * ECS	EC2 Container Service
@@ -93,19 +95,20 @@ LCU	Load Balancer Capacity Unit
 * OLAP	Online Analytics Processing
 * OCI	Open Container Initiative
 ## P 
-* PCI DSS	Payment Card Industry Data Security Standard
+* PCI DSS Payment Card Industry Data Security Standard
 * PVM	Para Virtual Machine
 * PV	ParaVirtual
 * PaaS	Platform as a Service
 ## R 
-* RAIDRedundant Array of Independent Disk
+* RAID  Redundant Array of Independent Disk
+* REST  REpresentational State Transfer (API)
 * RDS	Relational Database Service
 * RRS	Reduced Redundancy Storage
 * RI	Reserved Instance
 * RAM	Random-access Memory
-* RIE	Runtime Interface Emulator
-* RTO     Recovery Time Objective
-* RPO     Recovery Point Objective
+* RIE	Runtime Interface Emulator 
+* RTO   Recovery Time Objective
+* RPO   Recovery Point Objective
 ## S 
 * SSEServer Side Encryption
 * S3	Simple Storage Service
