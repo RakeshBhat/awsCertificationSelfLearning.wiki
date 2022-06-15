@@ -26,7 +26,8 @@ BYOL	Bring Your Own License
 * CRR	 Cross Region Replication
 * CI/CD	Continuous Integration/Continuous Deployment
 ## D 
-* DC    AWS Direct Connect
+* DX    AWS Direct Connect
+* DXGW  AWS Direct Connect Gateway
 * DMS	Database Migration Service
 * DNS	Domain Name System
 * DDoS	Distributed Denial of Service
