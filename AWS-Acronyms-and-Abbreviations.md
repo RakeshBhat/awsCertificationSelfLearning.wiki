@@ -99,6 +99,7 @@ LCU	Load Balancer Capacity Unit
 * PVM	Para Virtual Machine
 * PV	ParaVirtual
 * PaaS	Platform as a Service
+* PHZ   Private Hosted Zones
 ## R 
 * RAID  Redundant Array of Independent Disk
 * REST  REpresentational State Transfer (API)
