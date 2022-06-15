@@ -144,7 +144,8 @@ LCU	Load Balancer Capacity Unit
 * TPM	Technical Program Manager
 * TPS	Transaction Per Second
 * TCP	Transmission Control Protocol
-* TCO     Total Cost of Ownership
+* TCO   Total Cost of Ownership
+* TGW   Transit Gateway 
 ## V 
 * VPC	Virtual Private Cloud
 * VM	Virtual Machine
