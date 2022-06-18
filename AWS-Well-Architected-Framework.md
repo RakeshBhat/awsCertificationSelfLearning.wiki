@@ -15,9 +15,12 @@
 ## 3. Reliability
 > 1. https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html
 ## 4. Performance Efficiency
+> 1. https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/welcome.html
 ## 5. Cost Optimisation
+> 1. https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html
 ## 6. Sustainability
-> 1. https://aws.amazon.com/blogs/architecture/optimizing-your-aws-infrastructure-for-sustainability-part-iii-networking/
+> 1. https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html
+> 2. https://aws.amazon.com/blogs/architecture/optimizing-your-aws-infrastructure-for-sustainability-part-iii-networking/
 
 ### Resources
 ## AWS Blogs
