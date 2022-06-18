@@ -9,8 +9,8 @@
 > [CDK](https://workshops.aws/categories/CDK)
 ### Observability Workshops
 > [Observability](https://workshops.aws/categories/Observability)
-### Disaster Recovery Workshops
-> [Disaster](https://workshops.aws/categories/Disaster%20Recovery)
+### Disaster Recovery (DR) Workshops
+> [Disaster Recovery](https://workshops.aws/categories/Disaster%20Recovery)
 ### High Available (HA) Workshops
 > [High Available](https://workshops.aws/categories/HA)
 ### Encryption Workshops
