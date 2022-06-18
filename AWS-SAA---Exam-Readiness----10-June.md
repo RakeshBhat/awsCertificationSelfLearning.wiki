@@ -155,11 +155,14 @@ https://aws.amazon.com/products/databases/
     - Security Groups
     - NACLs
 
-- Hybrid Connectivity
+- [Hybrid Connectivity](https://aws.amazon.com/products/networking/hybrid-connectivity/)
+    - [Hybrid Cloud](https://aws.amazon.com/hybrid/)
     - VPC Peering
     - Transit Gateway
     - VPC Endpoints
     - Direct Connect
+    - AWS Outpost
+    - Route 53 resolver
 
 ### References
 
