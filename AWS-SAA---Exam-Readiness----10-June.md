@@ -157,9 +157,9 @@ https://aws.amazon.com/products/databases/
 
 - [Hybrid Connectivity](https://aws.amazon.com/products/networking/hybrid-connectivity/)
     - [Hybrid Cloud](https://aws.amazon.com/hybrid/)
-    - VPC Peering
-    - Transit Gateway
-    - VPC Endpoints
+    - [VPC Peering](https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html)
+    - [Transit Gateway](https://aws.amazon.com/transit-gateway/)
+    - VPC Endpoints (AWS PrivateLink)
     - Direct Connect
     - AWS Outpost
     - Route 53 resolver
@@ -178,6 +178,9 @@ https://aws.amazon.com/products/databases/
 - https://docs.aws.amazon.com/whitepapers/latest/how-aws-pricing-works/how-aws-pricing-works.pdf
 - https://d1.awsstatic.com/training-and-certification/ramp-up_guides/Ramp-Up_Guide_Architect.pdf
 - https://docs.aws.amazon.com/whitepapers/latest/introduction-aws-security/introduction-aws-security.pdf
+
+### Blogs
+- https://aws.amazon.com/blogs/architecture/choosing-your-vpc-endpoint-strategy-for-amazon-s3/
 
 
 
