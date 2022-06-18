@@ -15,7 +15,8 @@
 * AVX	Advanced Vector Extensions
 * AR    AWS Regions
 ## B
-BYOL	Bring Your Own License
+* BYOL	Bring Your Own License
+* BGP   Border Gateway Protocol
 ## C
 * CDN	Content Delivery Network
 * CDK   Cloud Development Kit
@@ -51,10 +52,11 @@ BYOL	Bring Your Own License
 * ENI	Elastic Network Interface
 * ECU	EC2 Compute Unit
 ## F 
-FIFO	First In First Out
-FaaS	Function as-a-Service
+* FIFO	First In First Out
+* FaaS	Function as-a-Service
 ## G
 * GW    Gateway
+* GRE   Generic Routing Encapsulation
 ## H 
 * HPC	High-Performance Compute
 * HVM	Hardware Virtual Machine
@@ -73,13 +75,13 @@ FaaS	Function as-a-Service
 * IPSec	Internet Protocol Security
 * IaaS	Infrastructure-as-a-Service
 ## J 
-JSON	JavaScript Object Notation
+* JSON	JavaScript Object Notation
 ## K 
-KMS	Key Management Service
-KVM	Kernel-based Virtual Machine
+* KMS	Key Management Service
+* KVM	Kernel-based Virtual Machine
 ## L 
-LB	Load Balancer
-LCU	Load Balancer Capacity Unit
+* LB	Load Balancer
+* LCU	Load Balancer Capacity Unit
 ## M 
 * MFA	Multi-Factor Authentication
 * MSTSC	Microsoft Terminal Service Client
@@ -137,6 +139,7 @@ LCU	Load Balancer Capacity Unit
 * SCA	Storage Class Analysis
 * STS	Security Token Service
 * SNI	Server Name Indication
+* SD-WAN Software-defined wide area network
 ## T 
 * TTL	Time To Live
 * TLS	Transport Layer Security
@@ -158,3 +161,4 @@ LCU	Load Balancer Capacity Unit
 ## W 
 * WAFWeb Application Firewall   
 * WAR    Well Architected Review
+* WAN    Wide Area Network
