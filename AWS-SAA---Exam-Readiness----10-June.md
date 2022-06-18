@@ -182,5 +182,8 @@ https://aws.amazon.com/products/databases/
 ### Blogs
 - https://aws.amazon.com/blogs/architecture/choosing-your-vpc-endpoint-strategy-for-amazon-s3/
 
+### Medium
+- https://medium.com/aws-serverless-microservices-with-patterns-best/aws-lambda-best-practices-and-event-driven-architecture-d6b897d9c96e
+
 
 
