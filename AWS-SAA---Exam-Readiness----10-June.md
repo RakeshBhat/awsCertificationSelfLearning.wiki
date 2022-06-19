@@ -157,9 +157,12 @@ https://aws.amazon.com/products/databases/
 
 - [Hybrid Connectivity](https://aws.amazon.com/products/networking/hybrid-connectivity/)
     - [Hybrid Cloud](https://aws.amazon.com/hybrid/)
-    - [VPC Peering](https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html)
     - [Transit Gateway](https://aws.amazon.com/transit-gateway/)
-    - VPC Endpoints (AWS PrivateLink)
+    - VPC Endpoints
+      - [Gateway Endpoints]
+      - [Interface Endpoints]
+      - [VPC Peering](https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html)
+      - [AWS PrivateLink]
     - Direct Connect
     - AWS Outpost
     - Route 53 resolver
