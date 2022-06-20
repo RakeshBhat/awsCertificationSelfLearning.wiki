@@ -114,6 +114,8 @@ Task Statement 2: Design highly available and/or fault-tolerant architectures.
 6. - [ ] Selecting an appropriate DR strategy to meet business requirements
 7. - [ ] Using AWS services that improve the reliability of legacy applications and applications not built for the cloud (for example, when application changes are not possible)
 8. - [ ] Using purpose-built AWS services for workloads
+
+***
 # Domain 3: Design High-Performing Architectures
 ## Task Statement 1: Determine high-performing and/or scalable storage solutions.
 ### Knowledge of:
@@ -175,11 +177,9 @@ Task Statement 2: Design highly available and/or fault-tolerant architectures.
 4. - [ ] Selecting the appropriate load balancing strategy
 ## Task Statement 5: Determine high-performing data ingestion and transformation solutions.
 ### Knowledge of:
-1. - [ ] Data analytics and visualization services with appropriate use cases (for example, Amazon
-Athena, AWS Lake Formation, Amazon QuickSight)
+1. - [ ] Data analytics and visualization services with appropriate use cases (for example, Amazon Athena, AWS Lake Formation, Amazon QuickSight)
 2. - [ ] Data ingestion patterns (for example, frequency)
-3. - [ ] Data transfer services with appropriate use cases (for example, AWS DataSync, AWS Storage
-Gateway)
+3. - [ ] Data transfer services with appropriate use cases (for example, AWS DataSync, AWS Storage Gateway)
 4. - [ ] Data transformation services with appropriate use cases (for example, AWS Glue)
 5. - [ ] Secure access to ingestion access points
 6. - [ ] Sizes and speeds needed to meet business requirements
