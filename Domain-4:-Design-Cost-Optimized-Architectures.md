@@ -1,5 +1,5 @@
-##Task Statement 1: Design cost-optimized storage solutions.
-#Knowledge of:
+## Task Statement 1: Design cost-optimized storage solutions.
+# Knowledge of:
 1. - [ ] Access options (for example, an S3 bucket with Requester Pays object storage)
 1. - [ ]  AWS cost management service features (for example, cost allocation tags, multi-account
 billing)
@@ -15,7 +15,7 @@ volume types)
 1. - [ ]  Storage access patterns
 1. - [ ]  Storage tiering (for example, cold tiering for object storage)
 1. - [ ]  Storage types with associated characteristics (for example, object, file, block)
-Skills in:
+# Skills in:
 1. - [ ]  Designing appropriate storage strategies (for example, batch uploads to Amazon S3 compared
 with individual uploads)
 1. - [ ]  Determining the correct storage size for a workload
