@@ -1,4 +1,4 @@
-# Domain 3: Design High-Performing Architectures
+
 ## Task Statement 1: Determine high-performing and/or scalable storage solutions.
 ### Knowledge of:
 1. - [ ] Hybrid storage solutions to meet business requirements
