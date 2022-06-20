@@ -3,7 +3,7 @@ The Solutions Architect – Associate Learning Path focuses on 4 different domai
 1. Design Resilient Architectures (30%)
 2. [Design High-Performing Architectures](https://github.com/RakeshBhat/awsCertificationSelfLearning/wiki/Domain-3:-Design-High-Performing-Architectures) (28%)
 3. Design Secure Applications and Architectures (24%)
-4. Design Cost-Optimized Architectures (18%)
+4. [Design Cost-Optimized Architectures](https://github.com/RakeshBhat/awsCertificationSelfLearning/wiki/Domain-4:-Design-Cost-Optimized-Architectures) (18%)
 
 
 ***
