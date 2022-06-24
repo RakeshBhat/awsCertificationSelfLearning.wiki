@@ -88,6 +88,7 @@
 * MPP	 Massive Parallel Processing
 * MITM	Man in the Middle Attack
 * MPLS	Multi Protocol Label Switching
+* MSK   Amazon Managed Streaming for Kafka
 ## N 
 * NFS	Network File System
 * NS	Name Server
