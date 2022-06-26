@@ -13,3 +13,4 @@
 * > [packetmischief](https://www.packetmischief.ca/2018/09/18/aws-abcs-ec2-instance-type-cheat-sheet/)
 > 5. Blog(s)
 * > [EC2 C7g Instances](https://aws.amazon.com/blogs/aws/new-amazon-ec2-c7g-instances-powered-by-aws-graviton3-processors/)
+* > [Amazon EC2](https://aws.amazon.com/blogs/aws/category/compute/amazon-ec2/)
