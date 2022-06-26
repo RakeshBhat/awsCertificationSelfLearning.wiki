@@ -11,3 +11,5 @@
 * > [mytechmint](https://www.mytechmint.com/aws-elastic-compute-cloud-ec2-cheat-sheet/)
 * > [cloud.in28minutes](https://cloud.in28minutes.com/aws-certification-ec2)
 * > [packetmischief](https://www.packetmischief.ca/2018/09/18/aws-abcs-ec2-instance-type-cheat-sheet/)
+> 5. Blog(s)
+* > [EC2 C7g Instances](https://aws.amazon.com/blogs/aws/new-amazon-ec2-c7g-instances-powered-by-aws-graviton3-processors/)
